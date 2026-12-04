@@ -4,7 +4,7 @@
 
 Página única (`index.html`, self-contained, Tailwind via CDN) com uma biblioteca de **16 prompts prontos pra usar** (13 system prompts e 3 entrevistas que escolhem por você), no estilo visual ARCKHÉ AI (dark premium âmbar). Cada prompt tem um cabeçalho (o que é · quando usar · técnicas · por que funciona) e um **botão "Copiar"** que copia o bloco bruto.
 
-**O que é:** 13 system prompts completos, montados a partir das técnicas do [Manual Oculto da IA](https://linnoff88-dev.github.io/arckhe-prompts-prontos/manual-oculto-ia/) — copie, troque os `{campos}`, cole no system prompt / `CLAUDE.md` / campo de instruções do seu agente.
+**O que é:** 13 system prompts completos, montados a partir das técnicas do [Manual Oculto da IA](https://linnoff88-dev.github.io/arckhe-prompts-prontos/) — copie, troque os `{campos}`, cole no system prompt / `CLAUDE.md` / campo de instruções do seu agente.
 
 **Publicado em:** https://linnoff88-dev.github.io/arckhe-prompts-prontos/
 
